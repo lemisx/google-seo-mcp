@@ -1,0 +1,19 @@
+{
+  "allowWrites": false,
+  "profiles": {
+    "acme": {
+      "siteUrl": "https://acme.example",
+      "gscSiteUrl": "sc-domain:acme.example",
+      "ga4PropertyId": "123456789",
+      "googleCredentialsPath": "~/.config/google-seo-mcp/acme-service-account.json",
+      "pagespeedApiKey": "YOUR_PAGESPEED_API_KEY",
+      "indexNowKey": "YOUR_INDEXNOW_KEY"
+    },
+    "globex": {
+      "siteUrl": "https://globex.example",
+      "gscSiteUrl": "https://globex.example/",
+      "ga4PropertyId": "987654321",
+      "googleCredentialsPath": "~/.config/google-seo-mcp/globex-service-account.json"
+    }
+  }
+}

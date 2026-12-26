@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+profiles.json
+*.local.json
+*service-account*.json
+*credentials*.json
+.DS_Store
+*.log
