@@ -1,6 +1,7 @@
 # google-seo-mcp
 
 [![npm version](https://img.shields.io/npm/v/@lemisx/google-seo-mcp.svg)](https://www.npmjs.com/package/@lemisx/google-seo-mcp)
+[![Glama MCP Score](https://glama.ai/mcp/servers/lemisx/google-seo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/lemisx/google-seo-mcp)
 [![CI](https://github.com/lemisx/google-seo-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/lemisx/google-seo-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
@@ -181,6 +182,16 @@ cd google-seo-mcp
 npm install
 npm run check   # typecheck + eslint + vitest + build
 ```
+
+---
+
+## Inspect & Try Online (Glama MCP)
+
+Browse all 14 tools, inspect the server's quality score, or test it directly using the [Glama MCP Server Listing](https://glama.ai/mcp/servers/lemisx/google-seo-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/lemisx/google-seo-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/lemisx/google-seo-mcp/badge" alt="google-seo-mcp MCP server" />
+</a>
 
 ---
 
