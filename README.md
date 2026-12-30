@@ -1,5 +1,6 @@
 # google-seo-mcp
 
+[![npm version](https://img.shields.io/npm/v/@lemisx/google-seo-mcp.svg)](https://www.npmjs.com/package/@lemisx/google-seo-mcp)
 [![CI](https://github.com/lemisx/google-seo-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/lemisx/google-seo-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
@@ -31,8 +32,8 @@ Most SEO MCP servers wrap a single API and dump raw JSON that bloats your LLM co
 ### 1. Interactive Setup (Recommended)
 
 ```bash
-npx -y google-seo-mcp init
-npx -y google-seo-mcp doctor
+npx -y @lemisx/google-seo-mcp init
+npx -y @lemisx/google-seo-mcp doctor
 ```
 
 ### 2. Connect to Your MCP Client
@@ -46,7 +47,7 @@ Using a multi-client config file:
   "mcpServers": {
     "google-seo-mcp": {
       "command": "npx",
-      "args": ["-y", "google-seo-mcp", "--config", "/absolute/path/to/google-seo-mcp.json"]
+      "args": ["-y", "@lemisx/google-seo-mcp", "--config", "/absolute/path/to/google-seo-mcp.json"]
     }
   }
 }
@@ -59,7 +60,7 @@ Or using environment variables for a single site:
   "mcpServers": {
     "google-seo-mcp": {
       "command": "npx",
-      "args": ["-y", "google-seo-mcp"],
+      "args": ["-y", "@lemisx/google-seo-mcp"],
       "env": {
         "GSC_SITE_URL": "sc-domain:example.com",
         "GA4_PROPERTY_ID": "123456789",
@@ -168,7 +169,7 @@ Create `google-seo-mcp.json` (see [examples/google-seo-mcp.example.json](./examp
 3. Grant the service account email:
    - **Restricted** (or **Full** for sitemap submit) access in Google Search Console → *Settings → Users and permissions*.
    - **Viewer** access in GA4 → *Admin → Property Access Management*.
-4. Run `npx google-seo-mcp doctor` to verify all connections.
+4. Run `npx -y @lemisx/google-seo-mcp doctor` to verify all connections.
 
 ---
 
@@ -180,6 +181,14 @@ cd google-seo-mcp
 npm install
 npm run check   # typecheck + eslint + vitest + build
 ```
+
+---
+
+## Built by LemisX
+
+Maintained by **[LemisX](https://lemisx.com)** — Software Engineering, AI Automation & Technical SEO/GEO Agency (creators of [Serproom](https://serproom.tech)).
+
+Need a custom MCP server, automated SEO pipeline, or agency analytics integration? Reach out via [lemisx.com](https://lemisx.com) or [Fiverr](https://www.fiverr.com/lemisx).
 
 ---
 

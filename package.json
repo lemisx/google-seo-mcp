@@ -1,6 +1,9 @@
 {
-  "name": "google-seo-mcp",
+  "name": "@lemisx/google-seo-mcp",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "All-in-one, multi-client Model Context Protocol (MCP) server for Google Search Console, GA4, PageSpeed Insights (CrUX), IndexNow, and automated SEO workflows.",
   "keywords": [
     "mcp",
@@ -18,10 +21,10 @@
     "cursor"
   ],
   "license": "MIT",
-  "author": "LemisX",
+  "author": "LemisX <hello@lemisx.com> (https://lemisx.com)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lemisx/google-seo-mcp.git"
+    "url": "git+https://github.com/lemisx/google-seo-mcp.git"
   },
   "homepage": "https://github.com/lemisx/google-seo-mcp#readme",
   "bugs": {
@@ -29,7 +32,7 @@
   },
   "type": "module",
   "bin": {
-    "google-seo-mcp": "./dist/index.js"
+    "google-seo-mcp": "dist/index.js"
   },
   "main": "./dist/server.js",
   "types": "./dist/server.d.ts",
@@ -49,7 +52,8 @@
     "test:watch": "vitest",
     "lint": "eslint src tests",
     "typecheck": "tsc --noEmit",
-    "check": "npm run typecheck && npm run lint && npm run test && npm run build"
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "prepublishOnly": "npm run check"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",

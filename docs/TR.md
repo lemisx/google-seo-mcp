@@ -15,8 +15,8 @@
 ## Hızlı Kurulum
 
 ```bash
-npx -y google-seo-mcp init
-npx -y google-seo-mcp doctor
+npx -y @lemisx/google-seo-mcp init
+npx -y @lemisx/google-seo-mcp doctor
 ```
 
 Oluşan `google-seo-mcp.json` dosyasını Claude Desktop, Cursor, VS Code veya Antigravity MCP ayarlarınıza ekleyin:
@@ -26,7 +26,7 @@ Oluşan `google-seo-mcp.json` dosyasını Claude Desktop, Cursor, VS Code veya A
   "mcpServers": {
     "google-seo-mcp": {
       "command": "npx",
-      "args": ["-y", "google-seo-mcp", "--config", "/tam/yol/google-seo-mcp.json"]
+      "args": ["-y", "@lemisx/google-seo-mcp", "--config", "/tam/yol/google-seo-mcp.json"]
     }
   }
 }
@@ -39,4 +39,4 @@ Oluşan `google-seo-mcp.json` dosyasını Claude Desktop, Cursor, VS Code veya A
 3. Service Account e-postasını:
    - Search Console'da **Kısıtlı (Restricted)** veya **Tam (Full)** kullanıcı olarak,
    - GA4'te **Görüntüleyen (Viewer)** rolüyle ekleyin.
-4. `npx google-seo-mcp doctor` komutuyla bağlantıları doğrulayın.
+4. `npx -y @lemisx/google-seo-mcp doctor` komutuyla bağlantıları doğrulayın.
