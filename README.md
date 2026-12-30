@@ -107,7 +107,7 @@ Create `google-seo-mcp.json` (see [examples/google-seo-mcp.example.json](./examp
 
 ---
 
-## Available Tools (14)
+## Available Tools (15)
 
 ### Discovery & Multi-Client
 | Tool | Description |
@@ -187,7 +187,7 @@ npm run check   # typecheck + eslint + vitest + build
 
 ## Inspect & Try Online (Glama MCP)
 
-Browse all 14 tools, inspect the server's quality score, or test it directly using the [Glama MCP Server Listing](https://glama.ai/mcp/servers/lemisx/google-seo-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector).
+Browse all 15 tools, inspect the server's quality score, or test it directly using the [Glama MCP Server Listing](https://glama.ai/mcp/servers/lemisx/google-seo-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector).
 
 <a href="https://glama.ai/mcp/servers/lemisx/google-seo-mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/lemisx/google-seo-mcp/badge" alt="google-seo-mcp MCP server" />
